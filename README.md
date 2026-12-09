@@ -12,9 +12,9 @@ A Python command-line application designed to help users prepare for and respond
 
 ## How to Run
 1. Make sure you have **Python 3** installed on your machine.
-2. Clone this repository or download the files:
+2. Clone this repository:
    ```bash
-   git clone [https://github.com/YOUR-USERNAME/radiation-emergency-assistant.git](https://github.com/YOUR-USERNAME/radiation-emergency-assistant.git)
+   git clone [https://github.com/wilson-deshaun-2025/radiation-emergency-assistant.git](https://github.com/wilson-deshaun-2025/radiation-emergency-assistant.git)
    cd radiation-emergency-assistant
    ```
 3. Run the script:
